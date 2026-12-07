@@ -21,7 +21,7 @@
     "regra": "valores negativos só no SCEE",
     "nivel": "aviso",
     "ok": false,
-    "detalhe": "145 linhas negativas fora do SCEE (2622 no SCEE, esperadas)"
+    "detalhe": "145 linhas negativas fora do SCEE (2671 no SCEE, esperadas)"
   },
   {
     "regra": "um nome por CNPJ",

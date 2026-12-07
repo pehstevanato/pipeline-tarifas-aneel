@@ -434,7 +434,7 @@ z
    </g>
   </g>
   <g id="text_3">
-   <!-- +8,7% -->
+   <!-- +8,6% -->
    <g style="fill: #257de0" transform="translate(267.84 53.045) scale(0.28 -0.28)">
     <defs>
      <path id="Inter-Bold-549" d="M 2081 -63 
@@ -469,12 +469,31 @@ L 647 703
 L 372 -1234 
 z
 " transform="scale(0.015625)"/>
+     <path id="Inter-Bold-547" d="M 2138 -63 
+C 3166 -63 3866 616 3866 1556 
+C 3866 2431 3253 3059 2431 3059 
+C 1922 3059 1472 2816 1263 2409 
+L 1231 2409 
+C 1231 3328 1556 3897 2172 3897 
+C 2541 3897 2800 3694 2878 3366 
+L 3816 3366 
+C 3722 4131 3088 4719 2172 4719 
+C 1028 4719 294 3784 294 2219 
+C 294 513 1191 -63 2138 -63 
+z
+M 2131 694 
+C 1669 694 1328 1069 1328 1528 
+C 1328 1984 1681 2363 2138 2363 
+C 2600 2363 2938 2000 2938 1531 
+C 2938 1056 2591 694 2131 694 
+z
+" transform="scale(0.015625)"/>
     </defs>
     <use xlink:href="#Inter-Bold-601"/>
     <use xlink:href="#Inter-Bold-549" transform="translate(67.875 0)"/>
     <use xlink:href="#Inter-Bold-5df" transform="translate(130.875 0)"/>
-    <use xlink:href="#Inter-Bold-548" transform="translate(161.75 0)"/>
-    <use xlink:href="#Inter-Bold-6ca" transform="translate(219.90625 0)"/>
+    <use xlink:href="#Inter-Bold-547" transform="translate(161.359375 0)"/>
+    <use xlink:href="#Inter-Bold-6ca" transform="translate(226.296875 0)"/>
    </g>
   </g>
   <g id="text_4">
@@ -650,27 +669,6 @@ z
   <g id="text_5">
    <!-- 68% -->
    <g style="fill: #257de0" transform="translate(514.08 53.045) scale(0.28 -0.28)">
-    <defs>
-     <path id="Inter-Bold-547" d="M 2138 -63 
-C 3166 -63 3866 616 3866 1556 
-C 3866 2431 3253 3059 2431 3059 
-C 1922 3059 1472 2816 1263 2409 
-L 1231 2409 
-C 1231 3328 1556 3897 2172 3897 
-C 2541 3897 2800 3694 2878 3366 
-L 3816 3366 
-C 3722 4131 3088 4719 2172 4719 
-C 1028 4719 294 3784 294 2219 
-C 294 513 1191 -63 2138 -63 
-z
-M 2131 694 
-C 1669 694 1328 1069 1328 1528 
-C 1328 1984 1681 2363 2138 2363 
-C 2600 2363 2938 2000 2938 1531 
-C 2938 1056 2591 694 2131 694 
-z
-" transform="scale(0.015625)"/>
-    </defs>
     <use xlink:href="#Inter-Bold-547"/>
     <use xlink:href="#Inter-Bold-549" transform="translate(64.9375 0)"/>
     <use xlink:href="#Inter-Bold-6ca" transform="translate(130.03125 0)"/>

@@ -186,5 +186,5 @@ st.dataframe(
 st.divider()
 st.caption(
     "Projeto de portfólio de Pedro Stevanato · pipeline ETL em Python, pandas, DuckDB e SQL · "
-    "[código no GitHub](https://github.com/pehppo/pipeline-tarifas-aneel)"
+    "[código no GitHub](https://github.com/pehstevanato/pipeline-tarifas-aneel)"
 )

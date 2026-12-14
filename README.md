@@ -2,7 +2,7 @@
 
 Pipeline de dados que baixa as tarifas homologadas pela **ANEEL**, trata e valida os dados, modela um pequeno *data warehouse* em **DuckDB/SQL** e gera, sozinho, um relatório com gráficos e um **app interativo**.
 
-[![testes](https://github.com/pehppo/pipeline-tarifas-aneel/actions/workflows/testes.yml/badge.svg)](https://github.com/pehppo/pipeline-tarifas-aneel/actions/workflows/testes.yml)
+[![testes](https://github.com/pehstevanato/pipeline-tarifas-aneel/actions/workflows/testes.yml/badge.svg)](https://github.com/pehstevanato/pipeline-tarifas-aneel/actions/workflows/testes.yml)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![DuckDB](https://img.shields.io/badge/DuckDB-SQL-FFF000?logo=duckdb&logoColor=black)
 ![Streamlit](https://img.shields.io/badge/Streamlit-app-FF4B4B?logo=streamlit&logoColor=white)
@@ -71,7 +71,7 @@ Problemas reais encontrados nos dados e como foram tratados:
 ## Como rodar
 
 ```bash
-git clone https://github.com/pehppo/pipeline-tarifas-aneel.git
+git clone https://github.com/pehstevanato/pipeline-tarifas-aneel.git
 cd pipeline-tarifas-aneel
 python -m venv .venv
 .venv\Scripts\activate          # no Linux/Mac: source .venv/bin/activate

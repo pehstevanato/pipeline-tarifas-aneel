@@ -2105,7 +2105,7 @@ z
    </g>
   </g>
   <g id="text_27">
-   <!-- Fonte: ANEEL, Tarifas de Aplicação das Distribuidoras (dados abertos) · gerados em 14/12/2026 -->
+   <!-- Fonte: ANEEL, Tarifas de Aplicação das Distribuidoras (dados abertos) · gerados em 21/12/2026 -->
    <g style="fill: #9c9c9c" transform="translate(14.4 375.84) scale(0.08 -0.08)">
     <defs>
      <path id="Inter-Regular-89" d="M 563 0 
@@ -2346,16 +2346,16 @@ z
     <use xlink:href="#Inter-Regular-267" transform="translate(3826.8125 0)"/>
     <use xlink:href="#Inter-Regular-300" transform="translate(3885.109375 0)"/>
     <use xlink:href="#Inter-Regular-6eb" transform="translate(3972.703125 0)"/>
-    <use xlink:href="#Inter-Regular-540" transform="translate(4000.828125 0)"/>
-    <use xlink:href="#Inter-Regular-544" transform="translate(4041.5 0)"/>
-    <use xlink:href="#Inter-Regular-5b1" transform="translate(4106.09375 0)"/>
-    <use xlink:href="#Inter-Regular-540" transform="translate(4142.125 0)"/>
-    <use xlink:href="#Inter-Regular-541" transform="translate(4182.796875 0)"/>
-    <use xlink:href="#Inter-Regular-5b1" transform="translate(4243.78125 0)"/>
-    <use xlink:href="#Inter-Regular-541" transform="translate(4279.8125 0)"/>
-    <use xlink:href="#Inter-Regular-53f" transform="translate(4340.796875 0)"/>
-    <use xlink:href="#Inter-Regular-541" transform="translate(4403.890625 0)"/>
-    <use xlink:href="#Inter-Regular-547" transform="translate(4464.875 0)"/>
+    <use xlink:href="#Inter-Regular-541" transform="translate(4000.828125 0)"/>
+    <use xlink:href="#Inter-Regular-540" transform="translate(4061.8125 0)"/>
+    <use xlink:href="#Inter-Regular-5b1" transform="translate(4102.484375 0)"/>
+    <use xlink:href="#Inter-Regular-540" transform="translate(4138.515625 0)"/>
+    <use xlink:href="#Inter-Regular-541" transform="translate(4179.1875 0)"/>
+    <use xlink:href="#Inter-Regular-5b1" transform="translate(4240.171875 0)"/>
+    <use xlink:href="#Inter-Regular-541" transform="translate(4276.203125 0)"/>
+    <use xlink:href="#Inter-Regular-53f" transform="translate(4337.1875 0)"/>
+    <use xlink:href="#Inter-Regular-541" transform="translate(4400.28125 0)"/>
+    <use xlink:href="#Inter-Regular-547" transform="translate(4461.265625 0)"/>
    </g>
   </g>
  </g>

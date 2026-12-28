@@ -1,6 +1,6 @@
 # Relatório: tarifas residenciais das distribuidoras de energia
 
-> Gerado automaticamente por `python -m tarifas`. Dados da ANEEL gerados em 21/12/2026.
+> Gerado automaticamente por `python -m tarifas`. Dados da ANEEL gerados em 28/12/2026.
 > Tarifa de Aplicação do subgrupo B1 residencial convencional, **sem tributos (ICMS, PIS/Cofins) e sem bandeiras**.
 
 ![Destaques](img/destaques.svg)
@@ -10,7 +10,7 @@
 - A tarifa residencial mediana foi de **R$ 0,3579/kWh** em 2011 para **R$ 0,7758/kWh** em 2026 (+117%).
 - Em 2013 a mediana caiu 14,0% (redução da MP 579) e, em 2015, subiu 30,4% (revisão tarifária extraordinária).
 - A participação da TUSD (uso da rede) na tarifa mediana passou de 61% em 2011 para 68% em 2026.
-- Nos últimos 12 meses, a variação mediana entre as 103 distribuidoras foi de **+8,6%**, indo de −47,5% a +39,7%.
+- Nos últimos 12 meses, a variação mediana entre as 100 distribuidoras foi de **+8,6%**, indo de −47,5% a +39,7%.
 
 ![Evolução da tarifa residencial](img/evolucao_tarifa_residencial.svg)
 
@@ -24,9 +24,9 @@
 |---|---:|---:|
 | CERES | R$ 1,5692 | +5,7% |
 | CERCI | R$ 1,5009 | +8,5% |
-| COOPERNORTE | R$ 1,3711 | +32,7% |
 | CERTREL | R$ 1,2242 | +8,6% |
 | CEDRAP | R$ 1,2191 | +11,8% |
+| CERAL ARARUAMA | R$ 1,2063 | −0,6% |
 
 ## Tarifas mais baixas hoje
 
